@@ -1,17 +1,12 @@
 ---
-title: "Computational Search for 3-existential graphs"
-excerpt: "Exhaustive search algorithm in C and Google Cloud Platform for combinatorial graph properties."
+title: "Searching for finite triangle-free graphs"
+excerpt: "A C enumeration pipeline and a BigQuery catalog for finding small graphs with prescribed extension properties."
 collection: portfolio
-date: 2025-01-01
+date: 2025-12-31
 ---
 
-## Overview
+I study finite graphs that share local properties with the infinite generic triangle-free graph. In one search, a candidate must supply a vertex with a prescribed pattern of neighbors and non-neighbors among a small set of existing vertices, while remaining triangle-free.
 
-**Link:** [GitHub Repository](https://github.com/Conair94/Triangle-free-finite-random-graphs)
+I implemented graph generation and exhaustive search in C, ran the search on Google Cloud, and cataloged results in BigQuery. The experiments investigate which small examples satisfy the extension conditions and can be compared with known families.
 
-This project involves the computational search for graphs with specific combinatorial properties.
-
-### contributions
-*   **Algorithm Design:** Implemented a graph generation and exhaustive search algorithm in **C** to catalog low-vertex examples for graphs with certain combinatorial properties.
-*   **Cloud Implementation:** Deployed the algorithm on **Google Cloud Platform**.
-*   **Data Management:** Created a searchable database of results in **BigQuery**.
+[Search code and mathematical background](https://github.com/Conair94/Triangle-free-finite-random-graphs)

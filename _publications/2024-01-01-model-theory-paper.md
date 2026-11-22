@@ -1,4 +1,5 @@
 ---
+published: false
 title: "On the Model Theory of Stochastic Processes"
 collection: publications
 category: manuscripts

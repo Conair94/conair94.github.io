@@ -2,13 +2,13 @@
 permalink: /
 title: "About Me"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-I am a 5th year Mathematics PhD candidate at the [University of Maryland](https://www-math.umd.edu/), specializing in **mathematical logic** with applications in probability, geometry, and combinatorics. I also work in formal methods, AI and LLM training, and am a passionate data scientist. 
+I am a Mathematics PhD candidate at the [University of Maryland, College Park](https://www-math.umd.edu/), expecting to graduate in spring 2027. I specialize in **mathematical logic** with applications in probability, geometry and combinatorics. My recent papers include a proof about finite models of the Farey graph and MathAdv, a collaborative benchmark for theorem provers.
 
-My research requires a deep understanding of abstract structures and rigorous logical reasoning, skills I am eager to apply to complex quantitative and qualitative problems. For the summer of 2026 I will be working as an AI/ML research intern at [Dexcom](https://www.dexcom.com). 
+In summer 2026, I worked as an AI/ML research intern at [Dexcom](https://www.dexcom.com). With Josephine Lamp and Mark Derdzinski, I developed an explainable AI method for studying how meals, activity and glucose history shape the range of outcomes a model predicts. We evaluated it on four glucose forecasting models. I also contributed to Dexcom’s glucose foundation model and worked on a research wiki that uses AI agents. [Read the forecasting paper on OpenReview](https://openreview.net/forum?id=Lh3RZCUS5W).
 
-Please feel free to explore my [Projects](/portfolio/) page <!--- and [Publications](/publications/) ---> to learn more about my work. You can also view my [CV](/cv/).
+My [Projects](/portfolio/) include Eidothea, a research-oriented agentic harness for mathematics, a study of song transitions across 1,967 Grateful Dead concerts, and a computational search for finite triangle-free graphs. You can also explore my [Publications](/publications/) and [CV](/cv/).
