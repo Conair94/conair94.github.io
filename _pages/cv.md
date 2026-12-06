@@ -38,6 +38,7 @@ Work Experience
 * **Graduate teaching assistant**, University of Maryland, 2021–present.
   * Led problem-solving sessions for over 540 students across nine semesters. Courses have included statistics, calculus, linear algebra, real and complex analysis, signal processing, transform methods, mathematical logic and axiomatic set theory.
 * **Research assistant**, University of Maryland, 2021–present.
+  * Joined the UMD research group on interpretable and explainable AI with [Professor Aravind Srinivasan](https://www.cs.umd.edu/~srin/).
   * Study model theory and combinatorics with applications to geometry. My work includes finite models of the Farey graph, finite automata and random walks, and Lean 4 evaluations of mathematical reasoning.
 * **Instructor and counselor**, Brin Mathematics Summer Camp, University of Maryland, summer 2025.
   * Taught olympiad-style problem solving to high school students.

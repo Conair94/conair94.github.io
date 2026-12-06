@@ -12,7 +12,7 @@ site_theme               : "default" # Currently available options are "default"
 title                    : "Connor Martinez Lockhart"
 title_separator          : "-"
 name                     : &name "Connor Lockhart"
-description              : &description "Mathematics PhD candidate at the University of Maryland researching probabilistic forecasts, AI evaluation and graph theory."
+description              : &description "Mathematical logician and UMD PhD candidate working in interpretable and explainable AI, with a background in mathematical logic, probability, and combinatorics."
 url                      : https://conair94.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,7 +26,7 @@ author:
   avatar           : "profile.png"
   name             : "Connor Martinez Lockhart"
   pronouns         : "He/They"  
-  bio              : "Mathematics PhD candidate at the University of Maryland, expecting to graduate in spring 2027. I study model theory and its connections to probability, geometry and combinatorics."
+  bio              : "Mathematical logician working in interpretable and explainable AI. UMD Mathematics PhD candidate, expected spring 2027."
   location         : "College Park, Maryland"
   employer         : "University of Maryland"
   uri              : # URL
