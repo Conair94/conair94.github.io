@@ -130,7 +130,7 @@ staticman:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
   hide                   : false     # change to true to hide the RSS feed in the footer
-  path                   : # blank (default) uses feed.xml
+  path                   : https://conair94.github.io/Quarto/index.xml
 
 
 # SEO Related
@@ -171,6 +171,15 @@ include:
   - files
 exclude:
   - qblog
+  - README.md
+  - CONTRIBUTING.md
+  - GEMINI.md
+  - markdown_generator
+  - scripts
+  - images/themes
+  - "files/*.pages"
+  - "files/*.docx"
+  - docker-compose.yaml
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -328,12 +337,6 @@ whitelist:
 #  - <base_path>/tags/my-awesome-tag/index.html ~> path: /tags/
 #  - <base_path/categories/my-awesome-category/index.html ~> path: /categories/
 #  - <base_path/my-awesome-category/index.html ~> path: /
-category_archive:
-  type: liquid
-  path: /categories/
-tag_archive:
-  type: liquid
-  path: /tags/
 # https://github.com/jekyll/jekyll-archives
 # jekyll-archives:
 #   enabled:
