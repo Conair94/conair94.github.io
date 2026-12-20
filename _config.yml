@@ -81,6 +81,8 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
+  conferences:
+    title: 'Conference papers'
   submissions:
     title: 'Conference submissions'
   preprints:
@@ -89,10 +91,8 @@ publication_category:
     title: 'Books'
   manuscripts:
     title: 'Journal Articles'    
-  conferences:
-    title: 'Conference Papers'
   talks:
-    title: 'Talks'
+    title: 'Conference presentations'
 
 # Site Settings
 show_publications        : true
